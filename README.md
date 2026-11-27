@@ -108,26 +108,33 @@ El contenido resultante de `dist/` puede desplegarse en cualquier servicio compa
 - [GitHub](https://github.com/Ancodi1)
 - [LinkedIn](https://www.linkedin.com/in/%C3%A1ngel-collazo-d%C3%ADaz-4896742a9/)
 
-## Proyecto PrestaShop
+## Proyectos destacados
 
-La ficha está en `/proyectos/prestashop-security-module/` y reutiliza el layout, las tarjetas, los botones y las tecnologías del portfolio. Los CTAs llevan a la sección de contacto existente. La ficha explica en español que el módulo está en pruebas finales previas al lanzamiento.
+### Módulo de seguridad para PrestaShop
 
-El contenido público se centraliza en `src/data/prestashop-security-module.ts`. Las seis categorías de características se han contrastado con el módulo local. Mantén las descripciones generales; el código del producto, su repositorio privado, sus archivos internos y su ZIP no forman parte de este sitio.
+Desarrollo propio de un módulo de ciberseguridad orientado a mejorar la protección y autenticación de usuarios en comercios electrónicos.
 
-### Añadir capturas reales
+- Integración con Front Office y Back Office.
+- Autenticación mediante WebAuthn y passkeys.
+- Gestión y configuración desde el panel de administración.
+- Persistencia de datos mediante tablas propias.
+- Compatibilidad con dispositivos móviles.
 
-Guarda imágenes revisadas en `public/imx/prestashop-security-module/` y añade cada entrada al array `screenshots`:
+El módulo es un producto de carácter privado y comercial, actualmente en fase de validación previa a su lanzamiento.
 
-```ts
-{
-  src: 'imx/prestashop-security-module/back-office.webp',
-  alt: 'Panel de configuración del módulo en Back Office',
-  caption: 'Configuración del módulo desde PrestaShop.',
-  width: 1440,
-  height: 900
-}
-```
+[Consultar la ficha del proyecto](https://www.angelcollazo.com/proyectos/prestashop-security-module/)
 
-La ruta y las dimensiones del ejemplo deben corresponder al archivo real. `ProjectScreenshots` muestra automáticamente la galería responsive con ampliación, textos alternativos y carga diferida. Hasta entonces muestra un aviso discreto, sin imágenes inventadas.
+### HelpDesk.NET
 
-Antes de añadir una captura, elimina datos personales, credenciales, dominios o rutas privadas y cualquier detalle interno de seguridad. Solo deben verse pantallas públicas de la interfaz con datos de demostración. No copies archivos del módulo a `public/`.
+Aplicación full stack para la gestión de incidencias y soporte técnico, desarrollada con .NET 10, Angular y PostgreSQL.
+
+- Autenticación JWT y autorización basada en roles.
+- Gestión de incidencias, usuarios, asignaciones y comentarios.
+- Historial de actividad.
+- Entorno Docker.
+- 1.197 pruebas automatizadas superadas.
+- Integración continua mediante GitHub Actions.
+
+Proyecto personal con desarrollo técnico finalizado y código fuente disponible públicamente.
+
+[Consultar repositorio de HelpDesk.NET](https://github.com/Ancodi1/HelpDesk.NET)
